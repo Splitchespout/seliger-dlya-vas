@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Селигер для Вас — Коттеджи и лофты на полуострове озера Селигер</title>
+  <meta name="description" content="6 деревянных коттеджей с каминами и 2-местные лофты на полуострове озера Селигер (д. Нижние Котицы, ул. Берёзовая, 7). Вода с двух сторон, русская баня на дровах, свой пирс, рейтинг 5.0 на Яндекс Картах.">
+  <meta name="theme-color" content="#201814">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Селигер для Вас — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 3L6.5 14h4.5L5.5 22h17l-5.5-8h4.5L14 3z"/>
+            <path d="M14 22v3"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Селигер для Вас</span>
+          <span class="brand-sub">Нижние Котицы · Полуостров</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#houses">Коттеджи</a>
+        <a href="#peninsula">Полуостров</a>
+        <a href="#seasons">Лето и зима</a>
+        <a href="#banya">Баня</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#faq">Условия</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79251493738" class="header-phone">+7 (925) 149-37-38</a>
+        <a href="#booking" class="btn btn-primary btn-sm">Забронировать</a>
+        <button class="burger-btn" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- МОБИЛЬНОЕ МЕНЮ -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="drawer-head">
+        <span class="brand-title">Селигер для Вас</span>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Закрыть меню">&times;</button>
+      </div>
+      <nav class="drawer-nav">
+        <a href="#houses" class="drawer-link">Коттеджи и лофты (7)</a>
+        <a href="#peninsula" class="drawer-link">Полуостров · Вода с двух сторон</a>
+        <a href="#seasons" class="drawer-link">Лето и зима на Селигере</a>
+        <a href="#banya" class="drawer-link">Русская баня на дровах</a>
+        <a href="#booking" class="drawer-link">Онлайн-бронирование и цены</a>
+        <a href="#reviews" class="drawer-link">Отзывы гостей (5.0)</a>
+        <a href="#faq" class="drawer-link">Условия и документы</a>
+        <a href="#contacts" class="drawer-link">Как добраться и контакты</a>
+      </nav>
+      <div class="drawer-contacts">
+        <a href="tel:+79251493738" class="drawer-phone">+7 (925) 149-37-38</a>
+        <a href="tel:+79953919101" class="drawer-phone secondary">+7 (995) 391-91-01</a>
+        <p class="drawer-hours">Ежедневно с 9:00 до 22:00</p>
+        <div class="drawer-messengers">
+          <a href="https://max.ru/u/f9LHodD0cOKghm0m09-5iKG_Rb7ccGnupgr-JsRzNuqCwK6hz7GWcWiq8ck" target="_blank" rel="noopener" class="msg-pill">MAX</a>
+          <a href="https://wa.me/79251493738" target="_blank" rel="noopener" class="msg-pill">WhatsApp</a>
+          <a href="https://t.me/+79251493738" target="_blank" rel="noopener" class="msg-pill">Telegram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy reveal-item">
+            <div class="pill-badge">
+              <span class="star" aria-hidden="true">★</span>
+              <span>5.0 на Яндекс Картах</span>
+              <span class="dot" aria-hidden="true">·</span>
+              <span>Вода с двух сторон</span>
+            </div>
+
+            <h1 class="hero-title">
+              Деревянные коттеджи в&nbsp;берёзовой роще на&nbsp;полуострове Селигера
+            </h1>
+
+            <p class="hero-lead">
+              6 тёплых бревенчатых домов с каминами и верандами плюс 2-местные лофты.
+              Приватный семейный отдых круглый год: свой берег и пирс, русская баня на дровах,
+              беседка с мангалом, казаном и коптильней у каждого дома.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#booking" class="btn btn-primary">Подобрать дом по датам</a>
+              <a href="#houses" class="btn btn-ghost">Смотреть все 7 домов</a>
+            </div>
+
+            <div class="hero-quick-links">
+              <span class="quick-label">Быстрая связь с хозяевами:</span>
+              <a href="https://max.ru/u/f9LHodD0cOKghm0m09-5iKG_Rb7ccGnupgr-JsRzNuqCwK6hz7GWcWiq8ck" target="_blank" rel="noopener" class="quick-chip">MAX</a>
+              <a href="https://wa.me/79251493738" target="_blank" rel="noopener" class="quick-chip">WhatsApp</a>
+              <a href="https://t.me/+79251493738" target="_blank" rel="noopener" class="quick-chip">Telegram</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal-item" style="--delay: 120ms;">
+            <div class="hero-slider" id="heroSlider">
+              <img src="images/hero/01.jpg" alt="Деревянный коттедж «Селигер для Вас» на берегу озера" class="hero-slide is-active graded-photo" fetchpriority="high">
+              <img src="images/hero/02.jpg" alt="Полуостров в Нижних Котицах — озеро Селигер" class="hero-slide graded-photo" loading="lazy">
+              <img src="images/hero/03.jpg" alt="Территория коттеджного комплекса в соснах и берёзах" class="hero-slide graded-photo" loading="lazy">
+              <img src="images/hero/04.jpg" alt="Закат и берег озера Селигер" class="hero-slide graded-photo" loading="lazy">
+
+              <div class="hero-visual-overlay"></div>
+
+              <div class="hero-visual-caption">
+                <div class="caption-tag">д. Нижние Котицы · ул. Берёзовая, 7</div>
+                <div class="hero-dots" id="heroDots" role="tablist" aria-label="Слайды главного экрана">
+                  <button type="button" class="hero-dot is-active" data-slide="0" aria-label="Фото 1"></button>
+                  <button type="button" class="hero-dot" data-slide="1" aria-label="Фото 2"></button>
+                  <button type="button" class="hero-dot" data-slide="2" aria-label="Фото 3"></button>
+                  <button type="button" class="hero-dot" data-slide="3" aria-label="Фото 4"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ПАНЕЛЬ БЫСТРОГО ПОДБОРА -->
+        <form class="search-bar reveal-item" id="heroQuickForm" style="--delay: 200ms;">
+          <div class="sb-field">
+            <label for="qCheckin">Заезд</label>
+            <input type="date" id="qCheckin" name="checkin">
+          </div>
+          <div class="sb-field">
+            <label for="qCheckout">Выезд</label>
+            <input type="date" id="qCheckout" name="checkout">
+          </div>
+          <div class="sb-field">
+            <span class="sb-label">Гости</span>
+            <div class="guest-stepper" role="group" aria-label="Количество гостей">
+              <button type="button" class="stepper-btn" id="guestMinus" aria-label="Уменьшить число гостей">−</button>
+              <span class="stepper-val" id="guestVal">4 гостя</span>
+              <button type="button" class="stepper-btn" id="guestPlus" aria-label="Увеличить число гостей">+</button>
+            </div>
+          </div>
+          <div class="sb-field">
+            <label for="qHouse">Формат дома</label>
+            <select id="qHouse" name="house">
+              <option value="all">Показать подходящие</option>
+              <option value="dom1">Дом с камином (6 мест)</option>
+              <option value="dom2">Дом с 2 спальнями (4 места)</option>
+              <option value="dom3">Лесной дом (8 мест)</option>
+              <option value="dom4">Дом Шале (4 места)</option>
+              <option value="dom5">Дом с балконом (6 мест)</option>
+              <option value="dom6">Дом «Орех» (4 места)</option>
+              <option value="loft">Лофт на двоих (2 места)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary sb-submit">Проверить даты</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ПОЛУОСТРОВ: 4 КЛЮЧЕВЫХ ФАКТА -->
+    <section class="section stats-section" id="peninsula">
+      <div class="container">
+        <div class="section-head reveal-item">
+          <div class="eyebrow">Уникальная локация</div>
+          <h2 class="section-title">Полуостров, где вода окружает вас с&nbsp;двух сторон</h2>
+          <p class="section-subtitle">
+            Забудьте о спорах, первая ли у нас линия: наши дома стоят на тихом полуострове в деревне Нижние Котицы.
+            Свежий сосновый воздух, пение птиц и домашний комфорт без отельной суеты.
+          </p>
+        </div>
+
+        <div class="facts-grid">
+          <article class="fact-card reveal-item" style="--delay: 0ms;">
+            <div class="fact-num">2 берега</div>
+            <h3 class="fact-title">Свой полуостров и пирс</h3>
+            <p class="fact-text">Вода с обеих сторон территории: тихие бухты для купания, рыбалки с мостка и прогулок на лодке.</p>
+          </article>
+          <article class="fact-card reveal-item" style="--delay: 80ms;">
+            <div class="fact-num">7 объектов</div>
+            <h3 class="fact-title">От лофта до дома на 8+ гостей</h3>
+            <p class="fact-text">Отдельные деревянные дома в найм с полной приватностью — ключи у вас, рядом своя беседка и мангал.</p>
+          </article>
+          <article class="fact-card reveal-item" style="--delay: 160ms;">
+            <div class="fact-num">★ 5.0</div>
+            <h3 class="fact-title">Рейтинг на Яндекс Картах</h3>
+            <p class="fact-text">Сотни тёплых отзывов семей и постоянных гостей, которые возвращаются к нам и летом, и зимой.</p>
+          </article>
+          <article class="fact-card reveal-item" style="--delay: 240ms;">
+            <div class="fact-num">365 дней</div>
+            <h3 class="fact-title">Тёплые дома круглый год</h3>
+            <p class="fact-text">Водяное отопление, дровяные печи-камины, горячая вода, полноценные кухни и москитные сетки летом.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАТАЛОГ ДОМОВ С ПЛАВНЫМ ПОЯВЛЕНИЕМ И ФИЛЬТРАМИ -->
+    <section class="section houses-section" id="houses">
+      <div class="container">
+        <div class="houses-head reveal-item">
+          <div>
+            <div class="eyebrow">Размещение</div>
+            <h2 class="section-title">Выберите свой дом на&nbsp;Селигере</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Фильтр домов по вместимости">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">Все дома <span class="pill-count">7</span></button>
+            <button type="button" class="filter-pill" data-filter="2" role="tab" aria-selected="false">На двоих <span class="pill-count">1</span></button>
+            <button type="button" class="filter-pill" data-filter="4" role="tab" aria-selected="false">До 4 гостей <span class="pill-count">3</span></button>
+            <button type="button" class="filter-pill" data-filter="6+" role="tab" aria-selected="false">6–8+ гостей <span class="pill-count">3</span></button>
+          </div>
+        </div>
+
+        <div class="houses-grid" id="housesGrid" aria-live="polite"></div>
+
+        <div class="houses-note reveal-item">
+          <div class="note-icon" aria-hidden="true">🏡</div>
+          <p>
+            <strong>У каждого коттеджа своя приватная зона:</strong> отдельная беседка, мангал, казан и коптильня для готовки на огне.
+            По предварительному запросу предоставляем детскую кроватку, стульчик, духовку и тостер.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПЕРЕКЛЮЧАТЕЛЬ СЕЗОНОВ: ЛЕТО И ЗИМА -->
+    <section class="section seasons-section" id="seasons">
+      <div class="container">
+        <div class="seasons-head reveal-item">
+          <div>
+            <div class="eyebrow">Отдых круглый год</div>
+            <h2 class="section-title">Селигер прекрасен в&nbsp;любой сезон</h2>
+          </div>
+          <div class="season-tabs" role="tablist" aria-label="Выбор сезона отдыха">
+            <button type="button" class="season-tab is-active" data-season="summer" role="tab" aria-selected="true">☀ Лето на воде</button>
+            <button type="button" class="season-tab" data-season="winter" role="tab" aria-selected="false">❄ Зима и межсезонье</button>
+          </div>
+        </div>
+
+        <div class="season-stage reveal-item" id="seasonStage">
+          <!-- Заполняется и плавно переключается из script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- РУССКАЯ БАНЯ НА ДРОВАХ -->
+    <section class="section banya-section" id="banya">
+      <div class="container">
+        <div class="banya-card reveal-item">
+          <div class="banya-gallery">
+            <div class="banya-main-wrap">
+              <img src="images/banya/01.jpg" alt="Русская баня на дровах — Селигер для Вас" class="banya-main-img graded-photo" id="banyaMainImg" loading="lazy">
+              <button type="button" class="photo-expand-btn" id="openBanyaLightbox" aria-label="Открыть все фото бани">Все 6 фото ↗</button>
+            </div>
+            <div class="banya-thumbs" id="banyaThumbs">
+              <button type="button" class="banya-thumb is-active" data-src="images/banya/01.jpg" aria-label="Фото бани 1"><img src="images/banya/01.jpg" alt="" class="graded-photo" loading="lazy"></button>
+              <button type="button" class="banya-thumb" data-src="images/banya/02.jpg" aria-label="Фото бани 2"><img src="images/banya/02.jpg" alt="" class="graded-photo" loading="lazy"></button>
+              <button type="button" class="banya-thumb" data-src="images/banya/03.jpg" aria-label="Фото бани 3"><img src="images/banya/03.jpg" alt="" class="graded-photo" loading="lazy"></button>
+              <button type="button" class="banya-thumb" data-src="images/banya/04.jpg" aria-label="Фото бани 4"><img src="images/banya/04.jpg" alt="" class="graded-photo" loading="lazy"></button>
+              <button type="button" class="banya-thumb" data-src="images/banya/05.jpg" aria-label="Фото бани 5"><img src="images/banya/05.jpg" alt="" class="graded-photo" loading="lazy"></button>
+              <button type="button" class="banya-thumb" data-src="images/banya/06.jpg" aria-label="Фото бани 6"><img src="images/banya/06.jpg" alt="" class="graded-photo" loading="lazy"></button>
+            </div>
+          </div>
+
+          <div class="banya-content">
+            <div class="eyebrow">Традиции пара</div>
+            <h2 class="section-title">Русская баня на&nbsp;дровах</h2>
+            <p class="banya-lead">
+              «Баня — такое родное слово. Сколько тепла и уюта оно в себе таит». Наша баня традиционная, на настоящих дровах:
+              мягкий живой пар, веники, возможность обтереться снегом зимой или окунуться прямо в озеро Селигер летом.
+            </p>
+            <ul class="banya-features">
+              <li>Настоящая дровяная печь и ароматная парная</li>
+              <li>Просторная комната отдыха для компании</li>
+              <li>Настольный теннис и караоке для душевного вечера</li>
+              <li>Выход к озеру и прохладной воде Селигера</li>
+            </ul>
+            <div class="banya-actions">
+              <a href="#booking" class="btn btn-primary">Забронировать дом с баней</a>
+              <button type="button" class="btn btn-ghost" id="openBanyaGalleryBtn">Смотреть фотогалерею</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЖИВОЕ ОНЛАЙН-БРОНИРОВАНИЕ BNOVO + ПРЯМАЯ СВЯЗЬ -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="section-head reveal-item">
+          <div class="eyebrow">Прямое бронирование без комиссий</div>
+          <h2 class="section-title">Свободные даты и&nbsp;актуальные цены</h2>
+          <p class="section-subtitle">
+            Официальный календарь «Селигер для Вас» обновляется в реальном времени и адаптирован под смартфоны.
+            Также вы можете моментально написать нам в удобный мессенджер — поможем подобрать дом под состав вашей семьи.
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <div class="booking-widget-card reveal-item">
+            <div class="widget-topbar">
+              <div class="widget-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Официальный модуль Bnovo · Прямые цены собственника</span>
+              </div>
+              <span class="widget-badge" id="selectedHouseHint">Все 7 домов</span>
+            </div>
+
+            <div class="bnovo-shell">
+              <div id="booking_iframe"></div>
+              <noscript>
+                <p class="bnovo-fallback">Для загрузки календаря включите JavaScript или позвоните нам: +7 (925) 149-37-38.</p>
+              </noscript>
+            </div>
+          </div>
+
+          <aside class="direct-card reveal-item" style="--delay: 100ms;">
+            <div class="eyebrow">Нужна помощь с выбором?</div>
+            <h3 class="direct-title">Забронируйте напрямую у&nbsp;хозяев</h3>
+            <p class="direct-text">
+              Подскажем лучший дом под вашу компанию, сориентируем по проживанию с питомцем, дополнительным местам,
+              рыбалке и времени заезда.
+            </p>
+
+            <div class="direct-request-box">
+              <div class="request-summary" id="requestSummary">
+                Выберите даты выше или сразу отправьте запрос в один клик
+              </div>
+              <div class="messenger-stack">
+                <a href="https://max.ru/u/f9LHodD0cOKghm0m09-5iKG_Rb7ccGnupgr-JsRzNuqCwK6hz7GWcWiq8ck" target="_blank" rel="noopener" class="btn btn-primary btn-full">Написать в MAX</a>
+                <a href="https://wa.me/79251493738" target="_blank" rel="noopener" class="btn btn-outline btn-full" id="waDirectBtn">Написать в WhatsApp</a>
+                <a href="https://t.me/+79251493738" target="_blank" rel="noopener" class="btn btn-outline btn-full">Написать в Telegram</a>
+              </div>
+            </div>
+
+            <div class="direct-phones">
+              <a href="tel:+79251493738" class="direct-phone-row">
+                <span class="dp-label">Основной телефон</span>
+                <span class="dp-num">+7 (925) 149-37-38</span>
+              </a>
+              <a href="tel:+79953919101" class="direct-phone-row">
+                <span class="dp-label">Второй номер</span>
+                <span class="dp-num">+7 (995) 391-91-01</span>
+              </a>
+              <div class="dp-hours">На связи ежедневно с 9:00 до 22:00</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ И РЕЙТИНГ ЯНДЕКС КАРТ -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="reviews-layout">
+          <div class="reviews-intro reveal-item">
+            <div class="eyebrow">Репутация</div>
+            <h2 class="section-title">Гости возвращаются к&nbsp;нам снова</h2>
+            <p class="section-subtitle">
+              Более 10 лет принимаем семьи и компании на полуострове в Нижних Котицах.
+              Мы дорожим своей репутацией и чистотой каждого дома.
+            </p>
+
+            <div class="rating-card">
+              <div class="rating-big">5.0</div>
+              <div class="rating-meta">
+                <div class="rating-stars" aria-label="5 из 5 звёзд">★★★★★</div>
+                <div class="rating-source">Высокий рейтинг на Яндекс Картах</div>
+              </div>
+            </div>
+
+            <div class="highlights-list">
+              <div class="hl-item">
+                <strong>Идеальная чистота и тепло</strong>
+                <span>Дома полностью готовы к заезду — чистейшее бельё, тёплые полы и камины, продуманная посуда.</span>
+              </div>
+              <div class="hl-item">
+                <strong>Настоящая тишина полуострова</strong>
+                <span>Вода с двух сторон, поют птицы, нет шума трассы — гости отмечают полноценную «перезагрузку».</span>
+              </div>
+              <div class="hl-item">
+                <strong>Заботливые хозяева</strong>
+                <span>Всегда на связи, подскажут лучшие рыбные места, дадут казан, коптильню или детскую кроватку.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="yandex-reviews-wrap reveal-item" style="--delay: 120ms;">
+            <iframe
+              src="https://yandex.ru/maps-reviews-widget/1093522556?comments"
+              title="Отзывы о комплексе Селигер для Вас на Яндекс Картах"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛОВИЯ ПРОЖИВАНИЯ, FAQ И ОФИЦИАЛЬНЫЕ ДОКУМЕНТЫ -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-head reveal-item">
+          <div class="eyebrow">Прозрачные правила</div>
+          <h2 class="section-title">Важные условия проживания</h2>
+          <p class="section-subtitle">
+            Собрали ответы на главные вопросы перед поездкой, чтобы вы планировали отдых спокойно и без сюрпризов.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-list reveal-item">
+            <details class="faq-item" open>
+              <summary>Во сколько заезд и выезд?</summary>
+              <div class="faq-body">
+                Заезд гостей — с <strong>16:00 до 23:00</strong>, выезд — до <strong>13:00</strong>.
+                Поздний выезд или ранний заезд обсуждаются индивидуально при наличии свободного окна.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Как происходит бронирование, оплата и отмена?</summary>
+              <div class="faq-body">
+                После подтверждения бронирования вносится предоплата <strong>50%</strong> — с этого момента выбранный коттедж гарантированно закрепляется за вами.
+                Бесплатная отмена бронирования возможна не позднее чем за <strong>30 дней</strong> до даты заезда.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Можно ли приехать с домашним питомцем?</summary>
+              <div class="faq-body">
+                Мы понимаем, что питомец — член семьи. Проживание с животными в <strong>коттеджах</strong> возможно по предварительному согласованию за дополнительную плату.
+                <strong>Важно:</strong> в двухместных лофтах размещение с собаками не предусмотрено.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>В каком формате сдаются дома?</summary>
+              <div class="faq-body">
+                Дома сдаются в найм исключительно для проживания в соответствии с Гражданским кодексом РФ (собственники не оказывают гостиничные услуги).
+                Мы готовим дом к вашему приезду и передаём ключи — дальше пространство полностью принадлежит вам, что сохраняет атмосферу настоящего домашнего уюта и приватности.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Что есть в домах для детей и готовки на огне?</summary>
+              <div class="faq-body">
+                На кухне каждого дома — плита, холодильник, микроволновка, электрочайник и полный набор посуды.
+                По запросу бесплатно ставим духовку и тостер, а также детскую кроватку и стульчик (кроме дома Шале №4).
+                Рядом с каждым домом — своя беседка, мангал, а для кулинарных экспериментов есть казан и коптильня.
+              </div>
+            </details>
+          </div>
+
+          <aside class="docs-card reveal-item" style="--delay: 100ms;">
+            <div class="eyebrow">Официальные документы</div>
+            <h3 class="docs-title">Договоры и памятки</h3>
+            <p class="docs-desc">Все условия зафиксированы открыто — можно скачать и ознакомиться до бронирования:</p>
+            <ul class="docs-list">
+              <li>
+                <a href="https://seliger4you.ru/images/files/%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80_%D0%BE%D1%84%D0%B5%D1%80%D1%82%D1%8B_%D0%94%D0%BE%D0%BC_%D1%81_%D0%BA%D0%B0%D0%BC%D0%B8%D0%BD%D0%BE%D0%BC_%D0%94%D0%BE%D0%BC_%D1%81_%D0%B4%D0%B2%D1%83%D0%BC%D1%8F_%D1%81%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D1%8F%D0%BC%D0%B8_%D0%94%D0%BE%D0%BC_%D0%9B%D0%B5%D1%81%D0%BD%D0%BE%D0%B9.pdf" target="_blank" rel="noopener">
+                  <span>Договор оферты (Дома №1, №2, №3)</span>
+                  <span class="doc-ext">PDF ↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://seliger4you.ru/images/files/%D0%94%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80_%D0%BE%D1%84%D0%B5%D1%80%D1%82%D1%8B_%D0%94%D0%BE%D0%BC_%D1%81_%D0%B1%D0%B0%D0%BB%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC_%D0%94%D0%BE%D0%BC%D0%B0_%D1%88%D0%B0%D0%BB%D0%B5.pdf" target="_blank" rel="noopener">
+                  <span>Договор оферты (Дом с балконом, Шале, Орех)</span>
+                  <span class="doc-ext">PDF ↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://seliger4you.ru/images/files/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B0_%D0%BF%D0%BE_%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%D0%BC_%D0%BE%D1%82%D0%BC%D0%B5%D0%BD%D1%8B_%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.pdf" target="_blank" rel="noopener">
+                  <span>Памятка по условиям отмены брони</span>
+                  <span class="doc-ext">PDF ↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://seliger4you.ru/images/files/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D1%80%D0%BE%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.pdf" target="_blank" rel="noopener">
+                  <span>Правила проживания</span>
+                  <span class="doc-ext">PDF ↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://seliger4you.ru/images/files/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf" target="_blank" rel="noopener">
+                  <span>Политика конфиденциальности</span>
+                  <span class="doc-ext">PDF ↗</span>
+                </a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ И КАК ДОБРАТЬСЯ -->
+    <section class="section contacts-section" id="contacts">
+      <div class="container">
+        <div class="contacts-layout">
+          <div class="contacts-info reveal-item">
+            <div class="eyebrow">Как добраться</div>
+            <h2 class="section-title">Ждём вас на&nbsp;Берёзовой улице</h2>
+
+            <div class="address-box">
+              <div class="addr-label">Адрес комплекса</div>
+              <div class="addr-val">Тверская область, Осташковский округ, деревня Нижние Котицы, ул.&nbsp;Берёзовая, д.&nbsp;7</div>
+              <p class="addr-tip">В Яндекс Навигаторе достаточно ввести <strong>«Селигер для Вас»</strong> — маршрут приведёт точно к воротам.</p>
+            </div>
+
+            <div class="route-cards">
+              <div class="route-item">
+                <strong>Из Москвы</strong>
+                <span>На авто по Новорижскому или Ленинградскому шоссе (~5 ч), либо на «Ласточке» до Твери и далее автобусом до Осташкова.</span>
+              </div>
+              <div class="route-item">
+                <strong>Из Санкт-Петербурга</strong>
+                <span>На авто через Торжок (лучшее покрытие дороги) или прямым поездом №189А до станции Осташков.</span>
+              </div>
+            </div>
+
+            <div class="contact-blocks">
+              <div>
+                <div class="cb-label">Телефоны (9:00 – 22:00)</div>
+                <a href="tel:+79251493738" class="cb-link">+7 (925) 149-37-38</a>
+                <a href="tel:+79953919101" class="cb-link">+7 (995) 391-91-01</a>
+              </div>
+              <div>
+                <div class="cb-label">Почта и соцсети</div>
+                <a href="mailto:seligerdom@list.ru" class="cb-link">seligerdom@list.ru</a>
+                <a href="https://vk.com/greenseliger" target="_blank" rel="noopener" class="cb-link">ВКонтакте · greenseliger ↗</a>
+              </div>
+            </div>
+
+            <div class="contacts-cta">
+              <a href="https://yandex.ru/maps/org/seliger_dlya_vas/1093522556/" target="_blank" rel="noopener" class="btn btn-primary">Построить маршрут в Яндексе ↗</a>
+              <a href="https://max.ru/u/f9LHodD0cOKghm0m09-5iKG_Rb7ccGnupgr-JsRzNuqCwK6hz7GWcWiq8ck" target="_blank" rel="noopener" class="btn btn-ghost">Написать в MAX</a>
+            </div>
+          </div>
+
+          <div class="map-card reveal-item" style="--delay: 120ms;">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?oid=1093522556&ol=biz&z=13"
+              title="Карта проезда — Селигер для Вас, д. Нижние Котицы"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-title">Селигер для Вас</div>
+        <div class="footer-note">Коттеджи и лофты на полуострове · д. Нижние Котицы, ул. Берёзовая, 7</div>
+      </div>
+      <div class="footer-links">
+        <a href="#houses">Коттеджи</a>
+        <a href="#banya">Баня</a>
+        <a href="#booking">Бронирование</a>
+        <a href="#faq">Условия</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+      <div class="footer-copy">© Селигер для Вас · Отдых на озере Селигер летом и зимой</div>
+    </div>
+  </footer>
+
+  <!-- ЗАКРЕПЛЁННАЯ МОБИЛЬНАЯ ПЛАШКА -->
+  <div class="mobile-sticky-bar" aria-label="Быстрые действия">
+    <a href="#booking" class="btn btn-primary msb-main">Подобрать дом</a>
+    <a href="tel:+79251493738" class="btn btn-outline msb-call">Позвонить</a>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО С ПОЛНЫМ ОПИСАНИЕМ И СВАЙП-ГАЛЕРЕЕЙ ДОМА -->
+  <div class="lightbox" id="houseModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="lightbox-backdrop" id="modalBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="modalClose" aria-label="Закрыть окно">&times;</button>
+
+      <div class="lightbox-media">
+        <div class="lb-stage" id="lbStage">
+          <img src="" alt="" id="lbMainImg" class="lb-main-img graded-photo">
+          <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Предыдущее фото">‹</button>
+          <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Следующее фото">›</button>
+          <div class="lb-counter" id="lbCounter">1 / 8</div>
+        </div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+      </div>
+
+      <div class="lightbox-body">
+        <div class="lb-badge" id="modalBadge"></div>
+        <h3 class="lb-title" id="modalTitle"></h3>
+        <p class="lb-desc" id="modalDesc"></p>
+
+        <div class="lb-floors" id="modalFloors"></div>
+        <div class="lb-tags" id="modalTags"></div>
+        <div class="lb-warning" id="modalNote"></div>
+
+        <div class="lb-actions">
+          <button type="button" class="btn btn-primary" id="modalBookBtn">Проверить свободные даты</button>
+          <a href="https://max.ru/u/f9LHodD0cOKghm0m09-5iKG_Rb7ccGnupgr-JsRzNuqCwK6hz7GWcWiq8ck" target="_blank" rel="noopener" class="btn btn-ghost">Спросить в MAX</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://widget.reservationsteps.ru/iframe/library/dist/booking_iframe.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
